@@ -1,0 +1,26 @@
+{
+    "demo": {
+        "password": "demo123",
+        "balance": 73198.0,
+        "portfolio": {
+            "APPL": {
+                "shares": 123,
+                "avg_price": 0
+            },
+            "AAPL": {
+                "shares": 100,
+                "avg_price": 268.02
+            }
+        }
+    },
+    "chut_ke_saudagar": {
+        "password": "demo123",
+        "balance": 89500.0,
+        "portfolio": {
+            "A9U.SG": {
+                "shares": 1000,
+                "avg_price": 10.5
+            }
+        }
+    }
+}
